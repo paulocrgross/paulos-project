@@ -1,0 +1,46 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "Monster Dream Team" [ref=e7] [cursor=pointer]:
+        - /url: "#/"
+      - generic [ref=e8]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "My Monster Team" [ref=e11] [cursor=pointer]:
+              - /url: "#/mine"
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - button "" [ref=e14] [cursor=pointer]:
+              - generic [ref=e15]: 
+  - generic [ref=e20]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - button "New Monster" [ref=e25] [cursor=pointer]
+          - button "Random Monster" [ref=e26] [cursor=pointer]
+          - button "Remove All Monsters" [ref=e27] [cursor=pointer]
+        - generic [ref=e28]:
+          - button "Unfavorite All" [ref=e29] [cursor=pointer]
+          - button "Create Random Monster Team" [ref=e30] [cursor=pointer]
+          - button "Sort Monsters" [ref=e31] [cursor=pointer]
+      - separator [ref=e32]
+      - paragraph [ref=e33]: "Number of monsters: 2"
+      - generic [ref=e35]:
+        - link "Vampire He just wants your blood." [ref=e37] [cursor=pointer]:
+          - /url: "#/mine/0"
+          - generic [ref=e38]:
+            - heading "Vampire" [level=4] [ref=e39]
+            - paragraph [ref=e40]: He just wants your blood.
+          - generic [ref=e41]: 
+          - generic [ref=e42]: 
+        - link "Swamp Creature He awaits you in the swamp." [ref=e44] [cursor=pointer]:
+          - /url: "#/mine/1"
+          - generic [ref=e45]:
+            - heading "Swamp Creature" [level=4] [ref=e46]
+            - paragraph [ref=e47]: He awaits you in the swamp.
+          - generic [ref=e48]: 
+    - heading "Select a Monster to edit." [level=3] [ref=e51]
+```

@@ -1,0 +1,21 @@
+{
+  "name": "playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright end-to-end testing project",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test --project='Google Chrome'",
+    "test:debug": "playwright test --debug --project='Google Chrome'",
+    "test:ui": "playwright test --ui --project='Google Chrome'",
+    "test:headed": "playwright test --headed --project='Google Chrome'",
+    "test:chromium": "playwright test --project=chromium",
+    "test:chrome": "playwright test --project='Google Chrome'",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
